@@ -17,6 +17,6 @@ jobs :
         with:
           node-version: '24'
       - name:Install dependencies
-        uses:npm ci
+        run: ci
       - name:Run tests
-        uses:npm test
+        run:npm test
